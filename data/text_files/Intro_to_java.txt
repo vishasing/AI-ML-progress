@@ -1,0 +1,12 @@
+Java is a class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible. 
+    It is a general-purpose programming language intended to let programmers write once, run anywhere (WORA), meaning that compiled Java code can run on all platforms that support Java without the need for recompilation.
+
+
+    Key features of Java include:
+    1. Platform independence
+    2. Object-oriented programming
+    3. Strong memory management
+    4. Multithreading capabilities
+    5. Rich standard library
+
+    Java's robustness and scalability make it a preferred choice for enterprise applications and large-scale systems.
